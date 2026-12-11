@@ -1,5 +1,7 @@
 # Awesome Vibe Coding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) <!-- omit in toc -->
 
+[![Explained on RepoVibe](https://repovibe.app/badge/explained.svg)](https://repovibe.app/p/CrYpToWaL/awesome-vibe-coding)
+
 > A curated list of vibe coding references, collaborating with AI to write code.
 
 English | [Português](./README-PT.md) | [한국어](./README-KR.md) | [中文](./README-CN.md) | [日本語](./README-JP.md)
